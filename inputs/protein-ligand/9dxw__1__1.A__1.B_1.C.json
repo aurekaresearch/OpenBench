@@ -1,0 +1,43 @@
+[
+  {
+    "modelSeeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "name": "9dxw__1__1.A__1.B_1.C",
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MISNSSAESISAPPNDSTIPHLAIDPFSLDFFDDPYPDQQTLRDAGPVVYLDKWNVYGVARYAEVHAVLNDPTTFCSSRGVGLSDFKKEKPWRPPSLILEADPPAHTRPRAVLSKVLSPATMKTIRDGFAAAADAKVDELLQRGCIDAIADLAEAYPLSVFPDAMGLKQEGREHLLPYAGLVANAFGPPNELRQTAIERSAPHQAYVNEQCQRPNLAPGGFGACIHAFTDTGEITPDEAPLLVRSLLSAGLDTTVNGIGAAVYCLARFPGELQRLRSDPTLARNAFEEAVRFESPVQTFFRTTTREVELGGAVIGEGEKVLMFLGSANRDPRRWSDPDLYDITRKTSGHVGFGSGVHMCVGQLVARLEGEVMLSALARKVAAIDIDGPVKRRFNNTLRGLESLPVKLTPA",
+          "count": 1,
+          "id": [
+            "A"
+          ],
+          "pairedMsaPath": "msa/protein-ligand/33697e282e8f5c1ab448ecf32667cdaa/pairing.a3m",
+          "unpairedMsaPath": "msa/protein-ligand/33697e282e8f5c1ab448ecf32667cdaa/non_pairing.a3m"
+        }
+      },
+      {
+        "ligand": {
+          "ligand": "CCD_HEM",
+          "count": 1,
+          "id": [
+            "B"
+          ]
+        }
+      },
+      {
+        "ligand": {
+          "ligand": "CC(C)(C)c1ccc(C(=O)O)cc1",
+          "count": 1,
+          "id": [
+            "C"
+          ]
+        }
+      }
+    ]
+  }
+]
